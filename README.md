@@ -12,7 +12,8 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&color=FFFFFF¢er=true… />
 </p>
  
----
+
+
  
 ## 👤 About Me
  
@@ -26,6 +27,7 @@
 
 - ✨ Welcome to my digital world!
  
+
   
 
 | **Lab Task 1: Using 2 dimensional arrays**| [Lab-Task1](LabTask1rayvencalma.pdf) |
