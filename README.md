@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Calma | My Portfolio</title>
 
     <style>
@@ -23,80 +22,98 @@
 
         /* NAVIGATION */
         nav {
-            background: #171024;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
             padding: 20px;
-            text-align: center;
+            background: #171024;
             position: sticky;
             top: 0;
-            z-index: 10;
+            z-index: 100;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 15px;
-            font-size: 16px;
+            font-size: 17px;
+            transition: 0.3s;
         }
 
         nav a:hover {
             color: #bd83ff;
+            text-shadow: 0 0 10px #a855f7;
         }
 
         /* HOME */
         .home {
-            min-height: 600px;
+            min-height: 650px;
+            padding: 80px 7%;
             display: flex;
-            justify-content: space-around;
             align-items: center;
-            padding: 60px 8%;
-            gap: 30px;
+            justify-content: space-between;
+            gap: 40px;
         }
 
-        .home h1 {
+        .hero {
+            max-width: 55%;
+        }
+
+        .hero h1 {
+            font-size: 50px;
             color: #bd83ff;
-            font-size: 45px;
-            margin-bottom: 15px;
-            text-shadow: 0 0 15px #a855f7;
-        }
-
-        .home h2 {
+            text-shadow: 0 0 20px #a855f7;
             margin-bottom: 15px;
         }
 
-        .home p {
-            color: #d8c9e8;
+        .hero h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
             font-size: 18px;
-            line-height: 1.6;
-            max-width: 450px;
+            color: #d8c9e8;
+            line-height: 1.7;
         }
 
         /* PROFILE */
+        .profile {
+            width: 380px;
+            text-align: center;
+        }
+
         .profile img {
-            width: 300px;
-            height: 350px;
+            width: 100%;
+            height: 450px;
             object-fit: cover;
             border: 4px solid #bd83ff;
-            border-radius: 15px;
-            box-shadow: 0 0 20px #a855f7;
+            border-radius: 18px;
+            box-shadow: 0 0 30px #a855f7;
+        }
+
+        .profile p {
+            margin-top: 15px;
+            font-size: 20px;
+            font-weight: bold;
         }
 
         /* SECTIONS */
         section {
-            padding: 70px 8%;
+            padding: 75px 8%;
             text-align: center;
         }
 
         section h2 {
             color: #bd83ff;
-            font-size: 32px;
-            margin-bottom: 20px;
-            text-shadow: 0 0 10px #a855f7;
+            font-size: 35px;
+            margin-bottom: 25px;
+            text-shadow: 0 0 15px #a855f7;
         }
 
         section p {
             color: #d8c9e8;
             font-size: 17px;
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
         /* CARDS */
@@ -104,22 +121,23 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 20px;
-            margin-top: 30px;
+            gap: 25px;
+            margin-top: 35px;
         }
 
         .card {
             background: #171024;
             border: 2px solid #8b4bd1;
-            border-radius: 12px;
+            border-radius: 15px;
+            width: 270px;
             padding: 25px;
-            width: 250px;
+            box-shadow: 0 0 15px #5b238c;
             transition: 0.3s;
         }
 
         .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 0 20px #a855f7;
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px #a855f7;
         }
 
         .card h3 {
@@ -131,19 +149,24 @@
             font-size: 15px;
         }
 
+        /* ALTERNATE SECTION */
+        .dark-section {
+            background: #11091c;
+        }
+
         /* FOOTER */
         footer {
             background: #171024;
-            padding: 20px;
             text-align: center;
+            padding: 25px;
             color: #a98bc5;
         }
 
         /* MOBILE */
-        @media (max-width: 700px) {
-            nav a {
-                display: inline-block;
-                margin: 8px;
+        @media (max-width: 800px) {
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
             }
 
             .home {
@@ -151,13 +174,34 @@
                 text-align: center;
             }
 
-            .home h1 {
-                font-size: 32px;
+            .hero {
+                max-width: 100%;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .profile {
+                width: min(380px, 100%);
             }
 
             .profile img {
-                width: 250px;
-                height: 300px;
+                height: 400px;
+            }
+        }
+
+        @media (max-width: 450px) {
+            nav a {
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            section h2 {
+                font-size: 28px;
             }
         }
     </style>
@@ -174,85 +218,104 @@
         <a href="#final">Final</a>
     </nav>
 
-    <!-- HOME -->
+    <!-- HOME SECTION -->
     <div class="home" id="home">
 
-        <div>
+        <div class="hero">
             <h1>DOMAIN EXPANSION</h1>
+
             <h2>Welcome to My Portfolio!</h2>
 
             <p>
-                Welcome to my personal portfolio.
-                Explore my learning journey, laboratory
-                activities, projects, and achievements.
+                Enter my domain and explore my learning journey,
+                laboratory activities, and achievements.
+                Discover my experiences and progress throughout
+                this course.
             </p>
         </div>
 
         <div class="profile">
             <img src="profile.jpg" alt="My Profile Photo">
+            <p>MY PERSONAL PORTFOLIO</p>
         </div>
 
     </div>
 
-    <!-- ABOUT -->
-    <section id="about">
+    <!-- ABOUT SECTION -->
+    <section class="dark-section" id="about">
 
-        <h2>About Me</h2>
+        <h2>ABOUT ME</h2>
 
         <p>
-            Hello! I am a student who enjoys learning
-            new things and exploring technology.
-            This portfolio contains my activities,
-            experiences, and achievements.
+            Hello! Welcome to my personal portfolio.
+            I am a student who enjoys learning new things,
+            exploring technology, and developing new skills.
+            This website showcases my activities, projects,
+            and achievements.
         </p>
 
     </section>
 
-    <!-- LEARNING -->
+    <!-- LEARNING SECTION -->
     <section id="learning">
 
-        <h2>My Learning Journey</h2>
+        <h2>MY LEARNING JOURNEY</h2>
 
-        <p>Here are some things I learned throughout this course.</p>
+        <p>
+            Here are the things I learned and experienced
+            throughout this course.
+        </p>
 
         <div class="cards">
 
             <div class="card">
                 <h3>Lessons</h3>
-                <p>Different lessons that improved my knowledge.</p>
+                <p>
+                    Different lessons and topics that
+                    improved my knowledge.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Activities</h3>
-                <p>Practical activities that developed my skills.</p>
+                <p>
+                    Practical activities that helped me
+                    develop my skills.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Achievements</h3>
-                <p>My progress and accomplishments.</p>
+                <p>
+                    My progress and accomplishments
+                    throughout the course.
+                </p>
             </div>
 
         </div>
 
     </section>
 
-    <!-- MIDTERM -->
-    <section id="midterm">
+    <!-- MIDTERM SECTION -->
+    <section class="dark-section" id="midterm">
 
-        <h2>Midterm Activities</h2>
+        <h2>MIDTERM ACTIVITIES</h2>
 
-        <p>My activities and projects during the midterm period.</p>
+        <p>
+            This section contains my midterm activities,
+            laboratory exercises, and projects.
+        </p>
 
         <div class="cards">
 
             <div class="card">
                 <h3>Activity 1</h3>
-                <p>My first midterm activity.</p>
+                <p>My first midterm laboratory activity.</p>
             </div>
 
             <div class="card">
                 <h3>Activity 2</h3>
-                <p>My second midterm activity.</p>
+                <p>My second midterm laboratory activity.</p>
             </div>
 
             <div class="card">
@@ -264,23 +327,26 @@
 
     </section>
 
-    <!-- FINAL -->
+    <!-- FINAL SECTION -->
     <section id="final">
 
-        <h2>Final Activities</h2>
+        <h2>FINAL ACTIVITIES</h2>
 
-        <p>My activities and projects during the final period.</p>
+        <p>
+            This section showcases my final activities,
+            laboratory exercises, and projects.
+        </p>
 
         <div class="cards">
 
             <div class="card">
                 <h3>Activity 1</h3>
-                <p>My first final activity.</p>
+                <p>My first final laboratory activity.</p>
             </div>
 
             <div class="card">
                 <h3>Activity 2</h3>
-                <p>My second final activity.</p>
+                <p>My second final laboratory activity.</p>
             </div>
 
             <div class="card">
