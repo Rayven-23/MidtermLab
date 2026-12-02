@@ -8,7 +8,6 @@
     <title>Calma | My Portfolio</title>
 
     <style>
-        /* BASIC DESIGN */
         * {
             margin: 0;
             padding: 0;
@@ -27,13 +26,16 @@
             background: #171024;
             padding: 20px;
             text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
         }
 
         nav a {
             color: white;
             text-decoration: none;
             margin: 15px;
-            font-size: 17px;
+            font-size: 16px;
         }
 
         nav a:hover {
@@ -42,12 +44,11 @@
 
         /* HOME */
         .home {
+            min-height: 600px;
             display: flex;
             justify-content: space-around;
             align-items: center;
-            padding: 80px 5%;
-            min-height: 600px;
-            flex-wrap: wrap;
+            padding: 60px 8%;
             gap: 30px;
         }
 
@@ -81,7 +82,7 @@
 
         /* SECTIONS */
         section {
-            padding: 60px 8%;
+            padding: 70px 8%;
             text-align: center;
         }
 
@@ -140,14 +141,13 @@
 
         /* MOBILE */
         @media (max-width: 700px) {
-
             nav a {
                 display: inline-block;
                 margin: 8px;
-                font-size: 15px;
             }
 
             .home {
+                flex-direction: column;
                 text-align: center;
             }
 
@@ -159,7 +159,6 @@
                 width: 250px;
                 height: 300px;
             }
-
         }
     </style>
 </head>
@@ -180,7 +179,6 @@
 
         <div>
             <h1>DOMAIN EXPANSION</h1>
-
             <h2>Welcome to My Portfolio!</h2>
 
             <p>
@@ -191,8 +189,7 @@
         </div>
 
         <div class="profile">
-            <img src="158f0f27-2a6c-42de-9146-f702ac19ffa4.jpg"
-                 alt="My Profile Photo">
+            <img src="profile.jpg" alt="My Profile Photo">
         </div>
 
     </div>
@@ -216,35 +213,23 @@
 
         <h2>My Learning Journey</h2>
 
-        <p>
-            Here are some of the things I learned
-            throughout this course.
-        </p>
+        <p>Here are some things I learned throughout this course.</p>
 
         <div class="cards">
 
             <div class="card">
                 <h3>Lessons</h3>
-                <p>
-                    Different lessons and topics
-                    that improved my knowledge.
-                </p>
+                <p>Different lessons that improved my knowledge.</p>
             </div>
 
             <div class="card">
                 <h3>Activities</h3>
-                <p>
-                    Practical activities that helped
-                    me develop new skills.
-                </p>
+                <p>Practical activities that developed my skills.</p>
             </div>
 
             <div class="card">
                 <h3>Achievements</h3>
-                <p>
-                    My progress and accomplishments
-                    throughout the course.
-                </p>
+                <p>My progress and accomplishments.</p>
             </div>
 
         </div>
@@ -256,10 +241,7 @@
 
         <h2>Midterm Activities</h2>
 
-        <p>
-            These are my activities and projects
-            during the midterm period.
-        </p>
+        <p>My activities and projects during the midterm period.</p>
 
         <div class="cards">
 
@@ -287,10 +269,7 @@
 
         <h2>Final Activities</h2>
 
-        <p>
-            These are my activities and projects
-            during the final period.
-        </p>
+        <p>My activities and projects during the final period.</p>
 
         <div class="cards">
 
@@ -316,6 +295,7 @@
     <!-- FOOTER -->
     <footer>
         <p>© 2026 Calma | My Personal Portfolio</p>
+        <p>DOMAIN EXPANSION</p>
     </footer>
 
 </body>
