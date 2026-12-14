@@ -291,6 +291,7 @@
         </div>
     </section>
 
+    
     <!-- MIDTERM TASKS -->
     <section id="midterm">
         <h2>Midterm Laboratory Tasks</h2>
@@ -315,6 +316,12 @@
                 <a href="Student.java" target="_blank">View Task</a>
             </div>
 
+            <div class="card">
+                <h3>Laboratory Task 4</h3>
+                <p>My fourth laboratory activity and programming output.</p>
+                <a href="LabTask4.pdf" target="_blank">View Task</a>
+            </div>
+
         </div>
     </section>
 
@@ -323,15 +330,13 @@
         <h2>Final Laboratory Tasks</h2>
 
         <div class="cards">
-
             <div class="card">
-                <h3>Laboratory Task 4</h3>
-                <p>My fourth laboratory activity and programming output.</p>
-                <a href="Lab Task 4_Rayven.pdf" target="_blank">View Task</a>
+                <h3>Coming Soon</h3>
+                <p>New laboratory activities and outputs will be added here soon.</p>
             </div>
-
         </div>
     </section>
+
 
     <!-- CONTACT -->
     <section id="contact">
