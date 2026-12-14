@@ -1,5 +1,6 @@
 
-<!DOCTYPE html>
+
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -47,6 +48,7 @@ body::after {
     right: -150px;
 }
 
+/* PARTICLES */
 #particles {
     position: fixed;
     inset: 0;
@@ -377,6 +379,7 @@ footer {
     font-size: 13px;
 }
 
+/* ANIMATIONS */
 @keyframes appear {
     from {
         opacity: 0;
@@ -432,10 +435,13 @@ html {
 
 <body>
 
+<!-- PARTICLES -->
 <div id="particles"></div>
 
+<!-- NAVIGATION -->
 <nav>
     <div class="logo">RAYVEN.</div>
+
     <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -444,11 +450,15 @@ html {
     </div>
 </nav>
 
+<!-- HOME -->
 <section class="home" id="home">
     <div class="hero">
         <div class="small-title">WELCOME TO MY DIGITAL WORLD</div>
+
         <h1>RAYVEN CALMA</h1>
+
         <h2>Welcome to My GitHub Profile</h2>
+
         <p>
             Dream Big | Stay Creative | Learning Something New Every Day.
             Explore my digital portfolio and discover my programming
@@ -462,9 +472,12 @@ html {
     </div>
 </section>
 
+<!-- ABOUT -->
 <section id="about">
     <div class="section-label">GET TO KNOW ME</div>
+
     <h2>About Me</h2>
+
     <p class="section-description">
         A little introduction about myself and my journey in technology.
     </p>
@@ -472,7 +485,7 @@ html {
     <div class="about-container">
         <p>
             Hello! I'm <strong>Rayven Calma</strong>. Welcome to my digital
-            portfolio! I love learning new things and exploring the world
+            portfolio! I enjoy learning new things and exploring the world
             of programming and technology. I am always looking for ways
             to improve my skills, gain knowledge, and develop my creativity
             through different activities and projects.
@@ -487,9 +500,12 @@ html {
     </div>
 </section>
 
+<!-- LABORATORY TASKS -->
 <section id="tasks">
     <div class="section-label">MY WORK AND ACTIVITIES</div>
+
     <h2>Laboratory Tasks</h2>
+
     <p class="section-description">
         Here are some of my programming laboratory activities and outputs.
         Click the buttons to view the files.
@@ -530,14 +546,18 @@ html {
     </div>
 </section>
 
+<!-- CONTACT -->
 <section id="contact">
     <div class="section-label">LET'S CONNECT</div>
+
     <h2>Contact Me</h2>
+
     <p class="section-description">
         Feel free to reach out or visit my GitHub profile.
     </p>
 
     <div class="contact-container">
+
         <div class="contact-card">
             <h3>Email</h3>
             <a href="mailto:calmarp@students.nu-clark.edu.ph">
@@ -547,33 +567,40 @@ html {
 
         <div class="contact-card">
             <h3>GitHub</h3>
-            <a href="https://github.com/yourusername" target="_blank">
+            <a href="https://github.com/Rayven-23"
+               target="_blank" rel="noopener noreferrer">
                 Visit My GitHub Profile
             </a>
         </div>
+
     </div>
 </section>
 
+<!-- QUOTE -->
 <div class="quote">
     <p>"Keep learning, keep growing, and never stop dreaming."</p>
 </div>
 
+<!-- FOOTER -->
 <footer>
     © 2026 Rayven Calma | Digital Portfolio
     <br><br>
     Designed with creativity and passion.
 </footer>
 
+<!-- PARTICLE ANIMATION -->
 <script>
-/* ANIMATED BACKGROUND PARTICLES */
 const particleArea = document.getElementById("particles");
 
 for (let i = 0; i < 45; i++) {
     const particle = document.createElement("span");
+
     particle.className = "particle";
     particle.style.left = Math.random() * 100 + "%";
     particle.style.animationDelay = Math.random() * 9 + "s";
-    particle.style.animationDuration = (6 + Math.random() * 8) + "s";
+    particle.style.animationDuration =
+        (6 + Math.random() * 8) + "s";
+
     particleArea.appendChild(particle);
 }
 </script>
