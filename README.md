@@ -1,7 +1,6 @@
 
 
-
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -310,6 +309,12 @@
                 <a href="LabTask_2.pdf" target="_blank">View Task</a>
             </div>
 
+            <div class="card">
+                <h3>Laboratory Task 3</h3>
+                <p>My third laboratory activity and programming output.</p>
+                <a href="Student.java" target="_blank">View Task</a>
+            </div>
+
         </div>
     </section>
 
@@ -318,12 +323,6 @@
         <h2>Final Laboratory Tasks</h2>
 
         <div class="cards">
-
-            <div class="card">
-                <h3>Laboratory Task 3</h3>
-                <p>My third laboratory activity and programming output.</p>
-                <a href="Student.java" target="_blank">View Task</a>
-            </div>
 
             <div class="card">
                 <h3>Laboratory Task 4</h3>
