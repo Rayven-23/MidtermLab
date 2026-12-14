@@ -4,11 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Rayven Calma | Digital Portfolio</title>
 
 <style>
-
 /* GENERAL */
 * {
     margin: 0;
@@ -20,7 +18,7 @@
 body {
     background: #08080e;
     color: white;
-    font-family: 'Arial', sans-serif;
+    font-family: Arial, sans-serif;
     overflow-x: hidden;
 }
 
@@ -410,7 +408,6 @@ html {
 
 /* MOBILE */
 @media(max-width: 750px) {
-
     nav {
         flex-direction: column;
         gap: 18px;
@@ -447,7 +444,6 @@ html {
         padding: 25px;
     }
 }
-
 </style>
 </head>
 
@@ -455,8 +451,7 @@ html {
 
 <!-- NAVIGATION -->
 <nav>
-
-    <div class="logo">RC.</div>
+    <div class="logo">RAYVEN.</div>
 
     <div class="nav-links">
         <a href="#home">Home</a>
@@ -464,212 +459,172 @@ html {
         <a href="#tasks">Laboratory Tasks</a>
         <a href="#contact">Contact</a>
     </div>
-
 </nav>
 
 <!-- HOME -->
 <section class="home" id="home">
-
     <div class="hero">
-
-        <div class="small-title">
-            WELCOME TO MY DIGITAL SPACE
-        </div>
+        <div class="small-title">WELCOME TO MY DIGITAL WORLD</div>
 
         <h1>RAYVEN CALMA</h1>
 
-        <h2>Welcome to My GitHub Portfolio</h2>
+        <h2>Welcome to My GitHub Profile</h2>
 
         <p>
-            Dream Big. Stay Creative. Keep Learning.
-            Explore my programming journey, laboratory
-            activities, and the skills I continue to develop.
+            Dream Big | Stay Creative | Learning Something New Every Day.
+            Explore my digital portfolio and discover my programming
+            activities, laboratory tasks, and learning journey.
         </p>
 
         <div class="hero-buttons">
-
-            <a href="#about">Discover More</a>
-
-            <a href="#tasks">View My Tasks</a>
-
+            <a href="#tasks">Explore My Tasks</a>
+            <a href="#about">About Me</a>
         </div>
-
     </div>
-
 </section>
 
-<!-- ABOUT ME -->
+<!-- ABOUT -->
 <section id="about">
-
     <div class="section-label">GET TO KNOW ME</div>
 
     <h2>About Me</h2>
 
     <p class="section-description">
-        A little introduction about myself and my interests.
+        A little introduction about myself and my journey in the world of technology.
     </p>
 
     <div class="about-container">
-
         <p>
-            Hello! I'm <strong>Rayven Calma</strong>.
-            I love learning new things and exploring
-            the world of programming and technology.
-            I'm always looking forward to improving myself,
-            developing new skills, and discovering
-            creative ways to solve problems.
-            Welcome to my digital world!
+            Hello! I'm <strong>Rayven Calma</strong>, and welcome to my digital
+            portfolio. I enjoy learning new things and exploring the world
+            of programming and technology. I am always looking for
+            opportunities to improve my skills, gain knowledge, and develop
+            my creativity through different activities and projects.
+            This portfolio showcases my learning progress and laboratory tasks.
         </p>
 
         <div class="details">
-
-            <div class="detail">💻 Programming</div>
-
-            <div class="detail">🌱 Continuous Learning</div>
-
-            <div class="detail">🚀 Self Improvement</div>
-
-            <div class="detail">✨ Creativity</div>
-
+            <div class="detail">Programming</div>
+            <div class="detail">Technology</div>
+            <div class="detail">Creative Learning</div>
+            <div class="detail">Continuous Improvement</div>
         </div>
-
     </div>
-
 </section>
 
 <!-- LABORATORY TASKS -->
 <section id="tasks">
+    <div class="section-label">MY WORK AND ACTIVITIES</div>
 
-    <div class="section-label">MY WORK</div>
-
-    <h2>Midterm Laboratory Tasks</h2>
+    <h2>Laboratory Tasks</h2>
 
     <p class="section-description">
-        Explore my programming activities and laboratory outputs.
-        Each task represents a step in my learning journey.
+        Here are some of my programming laboratory activities and outputs.
+        Click the buttons to view the files.
     </p>
 
     <div class="task-container">
 
         <!-- TASK 1 -->
         <div class="task-card">
-
             <div class="task-number">01</div>
 
             <h3>Laboratory Task 1</h3>
 
             <p>
                 Using 2 Dimensional Arrays.
-                An introduction to organizing and processing
-                data using arrays.
+                An activity focused on understanding and applying
+                two-dimensional arrays in programming.
             </p>
 
             <a href="LabTask1rayvencalma.pdf" target="_blank">
-                View Laboratory Task
+                View Task
             </a>
-
         </div>
 
         <!-- TASK 2 -->
         <div class="task-card">
-
             <div class="task-number">02</div>
 
             <h3>Laboratory Task 2</h3>
 
             <p>
                 Using 3 Dimensional Arrays.
-                Exploring multidimensional data structures
-                in programming.
+                An activity that explores the use of three-dimensional
+                arrays and their applications.
             </p>
 
             <a href="LabTask_2.pdf" target="_blank">
-                View Laboratory Task
+                View Task
             </a>
-
         </div>
 
         <!-- TASK 3 -->
         <div class="task-card">
-
             <div class="task-number">03</div>
 
             <h3>Laboratory Task 3</h3>
 
             <p>
-                Student Java Programming Activity.
-                A programming output using Java.
+                Student Java Program.
+                A programming activity demonstrating the use of
+                Java through a student-related program.
             </p>
 
             <a href="Student.java" target="_blank">
-                View Laboratory Task
+                View Task
             </a>
-
         </div>
 
     </div>
-
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
-
     <div class="section-label">LET'S CONNECT</div>
 
     <h2>Contact Me</h2>
 
     <p class="section-description">
-        Feel free to connect with me through these platforms.
+        Feel free to reach out or visit my GitHub profile.
     </p>
 
     <div class="contact-container">
 
         <div class="contact-card">
-
-            <h3>📧 Email</h3>
+            <h3>Email</h3>
 
             <a href="mailto:calmarp@students.nu-clark.edu.ph">
                 calmarp@students.nu-clark.edu.ph
             </a>
-
         </div>
 
         <div class="contact-card">
-
-            <h3>💻 GitHub</h3>
+            <h3>GitHub</h3>
 
             <a href="https://github.com/yourusername" target="_blank">
-                Visit My GitHub
+                Visit My GitHub Profile
             </a>
-
         </div>
 
     </div>
-
 </section>
 
 <!-- QUOTE -->
 <div class="quote">
-
     <p>
         "Keep learning, keep growing, and never stop dreaming."
     </p>
-
 </div>
 
 <!-- FOOTER -->
 <footer>
-
-    <p>
-        © 2026 Rayven Calma | My Digital Portfolio
-    </p>
-
-    <p style="margin-top:10px;">
-        Designed with creativity and passion.
-    </p>
-
+    © 2026 Rayven Calma | Digital Portfolio
+    <br><br>
+    Designed with creativity and passion.
 </footer>
 
 </body>
 </html>
+
 
